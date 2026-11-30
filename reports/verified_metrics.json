@@ -1,0 +1,153 @@
+{
+  "audit": {
+    "rows_raw": 10194,
+    "rows_clean": 10194,
+    "rows_dropped": 0,
+    "missing_fields_detected": 0,
+    "zero_or_neg_sales": 0,
+    "zero_or_neg_cost": 0,
+    "invalid_units": 0,
+    "profit_identity_mismatches": 0,
+    "max_profit_identity_diff": 7.105427357601002e-15,
+    "us_4digit_zip_padded": 449,
+    "spacing_labels_standardized": 2064,
+    "division_mismatch_oth_fiz_rows": 6,
+    "labels_standardized": true,
+    "order_date_min": "2024-01-02",
+    "order_date_max": "2025-12-31",
+    "ship_date_min": "2026-06-30",
+    "ship_date_max": "2030-06-28",
+    "ship_lead_days_min": 904,
+    "ship_lead_days_max": 1642,
+    "unmapped_factory_rows": 0
+  },
+  "kpis": {
+    "total_sales": 141783.63,
+    "total_cost": 48340.83,
+    "total_profit": 93442.79999999999,
+    "total_units": 38654,
+    "total_orders": 8549,
+    "total_base_orders": 5111,
+    "total_lines": 10194,
+    "total_customers": 5044,
+    "active_products": 15,
+    "blended_margin_pct": 65.90521063679917,
+    "avg_profit_per_unit": 2.4174160500853725,
+    "monthly_margin_volatility_pp": 0.5254797191615772,
+    "products_below_threshold": 4,
+    "pareto_rev_sku_count": 5,
+    "pareto_rev_sku_pct": 33.33333333333333,
+    "pareto_profit_sku_count": 5,
+    "pareto_profit_sku_pct": 33.33333333333333,
+    "product_profit_hhi": 1831.460817568736,
+    "division_profit_hhi": 9058.018132931345,
+    "factory_profit_hhi": 4699.686416688321
+  },
+  "kazookles_reprice_5_00": {
+    "current_sales": 1205.75,
+    "current_profit": 92.75,
+    "current_margin_pct": 7.6923076923076925,
+    "simulated_units": 371.0,
+    "simulated_sales": 1855.0,
+    "simulated_cost": 1113.0,
+    "simulated_profit": 742.0,
+    "simulated_margin_pct": 40.0,
+    "profit_delta": 649.25,
+    "portfolio_margin_before_pct": 65.90521063679917,
+    "portfolio_margin_after_pct": 66.06062448502058
+  },
+  "kazookles_costcut_1_625": {
+    "current_sales": 1205.75,
+    "current_profit": 92.75,
+    "current_margin_pct": 7.6923076923076925,
+    "simulated_units": 371.0,
+    "simulated_sales": 1205.75,
+    "simulated_cost": 602.875,
+    "simulated_profit": 602.875,
+    "simulated_margin_pct": 50.0,
+    "profit_delta": 510.125,
+    "portfolio_margin_before_pct": 65.90521063679917,
+    "portfolio_margin_after_pct": 66.26500182002675
+  },
+  "top_5_states": [
+    {
+      "State/Province": "California",
+      "Orders": 1686,
+      "Sales": 27917.4,
+      "Gross_Profit": 18479.42,
+      "Gross_Margin_Pct": 66.19319850702429,
+      "Order_Share_Pct": 19.721604866066205
+    },
+    {
+      "State/Province": "New York",
+      "Orders": 942,
+      "Sales": 15541.03,
+      "Gross_Profit": 10222.44,
+      "Gross_Margin_Pct": 65.77710743753794,
+      "Order_Share_Pct": 11.018832612001404
+    },
+    {
+      "State/Province": "Texas",
+      "Orders": 833,
+      "Sales": 13416.09,
+      "Gross_Profit": 8909.53,
+      "Gross_Margin_Pct": 66.40928914460174,
+      "Order_Share_Pct": 9.74382968768277
+    },
+    {
+      "State/Province": "Pennsylvania",
+      "Orders": 487,
+      "Sales": 8027.03,
+      "Gross_Profit": 5225.47,
+      "Gross_Margin_Pct": 65.09842370092052,
+      "Order_Share_Pct": 5.696572698561235
+    },
+    {
+      "State/Province": "Washington",
+      "Orders": 432,
+      "Sales": 6921.15,
+      "Gross_Profit": 4566.64,
+      "Gross_Margin_Pct": 65.98094247343289,
+      "Order_Share_Pct": 5.0532225991344015
+    }
+  ],
+  "bottom_5_states": [
+    {
+      "State/Province": "Alberta",
+      "Region": "Pacific",
+      "Sales": 530.32,
+      "Gross_Margin_Pct": 61.528888218434155,
+      "Low_Margin_Mix_Pct": 33.941771006184936
+    },
+    {
+      "State/Province": "New Hampshire",
+      "Region": "Atlantic",
+      "Sales": 428.27,
+      "Gross_Margin_Pct": 61.767109533705366,
+      "Low_Margin_Mix_Pct": 9.80689751792094
+    },
+    {
+      "State/Province": "Nevada",
+      "Region": "Pacific",
+      "Sales": 759.46,
+      "Gross_Margin_Pct": 61.81760724725463,
+      "Low_Margin_Mix_Pct": 28.803360282305846
+    },
+    {
+      "State/Province": "Rhode Island",
+      "Region": "Atlantic",
+      "Sales": 805.76,
+      "Gross_Margin_Pct": 62.28157267672757,
+      "Low_Margin_Mix_Pct": 21.067067116759333
+    },
+    {
+      "State/Province": "Alabama",
+      "Region": "Gulf",
+      "Sales": 995.11,
+      "Gross_Margin_Pct": 62.51670669574217,
+      "Low_Margin_Mix_Pct": 18.666278099908553
+    }
+  ],
+  "pareto_profit_top5_cum": 95.05774655725214,
+  "pareto_rev_top5_cum": 92.88300772099007
+}
